@@ -1,0 +1,15 @@
+node_modules
+.next
+.next-build
+out
+.shots
+assets/work-src
+*.log
+*.tsbuildinfo
+.DS_Store
+.env
+.env.*
+
+# Design source files. The site uses the optimized copies in public/.
+/*.png
+/*.jpg
