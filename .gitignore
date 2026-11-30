@@ -13,3 +13,6 @@ assets/work-src
 # Design source files. The site uses the optimized copies in public/.
 /*.png
 /*.jpg
+
+# Local email signature. Not part of the site.
+email-signature.html

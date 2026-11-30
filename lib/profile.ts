@@ -9,5 +9,4 @@ export const profile = {
   xing: "https://www.xing.com/profile/Andrzej_Nowak040466",
   github: "https://github.com/topguru123456",
   email: "contact@andrzejnowak.dev",
-  site: "https://andrzejnowak.dev",
 };
