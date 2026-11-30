@@ -8,5 +8,6 @@ export const profile = {
   contra: "https://contra.com/andrzej_h3tf43s6",
   xing: "https://www.xing.com/profile/Andrzej_Nowak040466",
   github: "https://github.com/topguru123456",
-  email: "andrnowak.dev@gmail.com",
+  email: "contact@andrzejnowak.dev",
+  site: "https://andrzejnowak.dev",
 };
