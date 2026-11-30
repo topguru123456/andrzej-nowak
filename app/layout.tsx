@@ -24,6 +24,7 @@ const serif = Newsreader({
 const themeBoot = `(function(){try{var t=localStorage.getItem("theme");document.documentElement.dataset.theme=t==="light"?"light":"dark";}catch(e){document.documentElement.dataset.theme="dark";}})();`;
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://andrzejnowak.dev"),
   title: "Andrzej Nowak — Senior Full-Stack Engineer · SaaS, AI & Shopify",
   description: profile.description,
   authors: [{ name: profile.name }],
